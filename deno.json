@@ -1,0 +1,9 @@
+{
+  "tasks": {
+    "start": "deno run --allow-all supabase/functions/create-task/index.ts"
+  },
+  "imports": {
+    "std/": "https://deno.land/std@0.168.0/",
+    "@supabase/supabase-js": "https://cdn.skypack.dev/@supabase/supabase-js@2"
+  }
+}
